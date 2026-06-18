@@ -1,0 +1,16 @@
+# Root
+node_modules/
+.env
+
+# Astro build output
+astro-app/dist/
+
+# Infra generated artifacts
+infra/node_modules/
+infra/cdk.out/
+infra/bin/*.js
+infra/bin/*.d.ts
+infra/lib/*.js
+infra/lib/*.d.ts
+infra/test/*.js
+infra/test/*.d.ts

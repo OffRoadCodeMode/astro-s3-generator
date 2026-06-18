@@ -1,0 +1,22 @@
+{
+  "name": "astro-static-site-template",
+  "version": "0.1.0",
+  "private": true,
+  "workspaces": [
+    "astro-app",
+    "infra"
+  ],
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "dev": "npm run -w astro-app dev",
+    "build": "npm run -w astro-app build",
+    "preview": "npm run -w astro-app preview",
+    "infra:build": "npm run -w infra build",
+    "infra:test": "npm run -w infra test",
+    "infra:synth": "npm run -w infra synth",
+    "infra:deploy": "npm run -w infra deploy",
+    "infra:diff": "npm run -w infra diff"
+  }
+}
